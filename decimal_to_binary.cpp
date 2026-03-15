@@ -11,7 +11,7 @@ int main()
  cin>>sayi;
  if (sayi<1)
   {
-  cout<<"duzgun sayi gir";
+  cout<<"girilen sayi 0 dan buyuk olmalidir";
   getch();
   return 0;
   }
@@ -23,7 +23,7 @@ int main()
   sayi=sayi/2;
   i++;
  }
- cout<<"girilensayinin 2lik karsiligi:"<<endl;
+ cout<<"girilen sayinin 2lik karsiligi:"<<endl;
 
  for (int j=i-1; j >=0; j--) {
  cout<<diz[j];
